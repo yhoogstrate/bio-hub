@@ -1,0 +1,7 @@
+ - name: "hg19/GRCh38"
+ - taxon: 9606
+ - n-contigs: 23
+ - n-sequences: 25
+ - structure: [
+ 
+ ]
